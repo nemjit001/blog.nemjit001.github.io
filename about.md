@@ -4,15 +4,16 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+## Who am I?
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+My name is Tijmen Verhoef, and I am a Game Engine / Graphics programmer. I implement rendering pipelines,
+write custom shader code, and do performance optimization for video games and real-time graphics applications.
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+My portfolio website is available at over at [tverhoef.com][tverhoef.com]!
 
+## Education
 
-[jekyll-organization]: https://github.com/jekyll
+I hold a MSc. Game and Media Technology (Computer Science) from Utrecht University,
+and a BSc. Computer Science from the Vrije Universiteit Amsterdam.
+
+[tverhoef.com]: https://tverhoef.com
