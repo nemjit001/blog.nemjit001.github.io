@@ -11,7 +11,7 @@ I have decided to start recording my thoughts on programming, real-time graphics
 
 ## What do I want to share?
 
-After completing my Master's degree in Game and Media Technology, I have kept up with recent developments in the industry, specifically the graphics programming space. I do this by attending conferences ([GPC 2024/5/6][Graphics Programming Conference]), and by following (in my opintion) interesting graphics people on Bluesky.
+After completing my Master's degree in Game and Media Technology, I have kept up with recent developments in the industry, specifically the graphics programming space. I do this by attending conferences ([GPC 2024/5/6][Graphics Programming Conference]), and by following (in my opinion) interesting graphics people on Bluesky.
 
 After a year of reading all about graphics, and working on my own render engine, [Bonsai Engine], I want to try my hand at blogging. This to humbly contribute as another graphics and game development source on the *World Wide Web*.
 

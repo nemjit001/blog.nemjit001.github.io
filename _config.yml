@@ -1,6 +1,7 @@
 title: My Awesome Graphics Blog
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://blog.tverhoef.com" # the base hostname & protocol for your site, e.g. http://example.com
+timezone: Europe/Amsterdam
 
 author:
   name: Tijmen Verhoef
